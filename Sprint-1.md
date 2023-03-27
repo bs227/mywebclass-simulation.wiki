@@ -207,6 +207,12 @@
 • As a website owner, I want to measure automated test times, so that I can identify areas for improvement and optimize the testing process.
  * Story Points: 2
 
+• As a website owner, I want to develop automated tests using Playwright, so that I can measure website performance and identify issues.
+ * Story Points: 13
+
+• As a project manager, I want to set up a deployment that all members of my team can see, so that we can track progress and collaborate more effectively.
+ * Story Points: 3
+
 
 
 
