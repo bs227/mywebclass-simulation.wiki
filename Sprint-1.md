@@ -90,7 +90,9 @@
 
 ## Prioritize User Stories:
 1. As a website user with a disability, I want to be able to access and use the website without barriers, so that I can benefit from the content and functionality. 
-> Importance: High
+
+***
+ Importance: High
 > Urgency: High
 2. As a website owner, I want to implement GDPR requirements using Consent API and Javascript, so that I can comply with data protection regulations and protect user privacy. 
 Importance: High
