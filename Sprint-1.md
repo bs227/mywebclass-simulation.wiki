@@ -88,4 +88,14 @@
 * As a website owner, I want to develop automated tests using Playwright, so that I can measure website performance and identify issues.
 * As a project manager, I want to set up a deployment that all members of my team can see, so that we can track progress and collaborate more effectively.
 
+## Prioritize User Stories:
+1. As a website user with a disability, I want to be able to access and use the website without barriers, so that I can benefit from the content and functionality. 
+Importance: High
+Urgency: High
+2. As a website owner, I want to implement GDPR requirements using Consent API and Javascript, so that I can comply with data protection regulations and protect user privacy. 
+Importance: High
+Urgency: High
+3. As a website user, I want to be able to view the website in my preferred language, so that I can better understand the content. 
+
+
 
