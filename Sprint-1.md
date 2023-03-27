@@ -213,6 +213,29 @@
 • As a project manager, I want to set up a deployment that all members of my team can see, so that we can track progress and collaborate more effectively.
  * Story Points: 3
 
+## Define Acceptance Criteria
+
+* As a website owner, I want to research and update legal requirements for my website, so that I can ensure compliance with laws and regulations
+
+1. The website owner can access the legal requirements for their website through a dedicated section on the website and can easily understand the information provided.
+2.	The legal requirements listed are up-to-date and accurate, and the website owner can verify their compliance through documentation or other means.
+3.	The website owner can update their website to comply with any legal requirements that are not already met and can receive notifications when new legal requirements or changes to existing requirements are identified.
+4.	The website owner enters incorrect information, leading to inaccurate legal requirements being listed on the website.
+5.	The website owner does not understand the legal requirements listed and does not update their website to comply with them.
+6.	The website owner does not receive notifications when new legal requirements or changes to existing requirements are identified, leading to non-compliance with updated laws and regulations.
+7.	The resources or support for understanding and complying with legal requirements are not easily accessible or not helpful.
+
+	As a website user, I want to be able to view the website in my preferred language, so that I can better understand the content.
+
+1.	User selects a preferred language from the language selector.
+2.	The website content is displayed in the selected language.
+3.	The language selector is prominently displayed on all website pages.
+4.	The selected language persists across different pages of the website until the user manually changes it.
+5.	User selects a preferred language from the language selector.
+6.	If the selected language is not available for a particular page, the default language must be used.
+7.	If the user enters an unsupported language or makes a mistake while selecting the language, an error message should be displayed, informing the user of the error and providing instructions to correct it.
+
+
 
 
 
