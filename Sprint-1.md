@@ -44,34 +44,34 @@
 *  As a website owner, I want to perform testing and resolve any issues that arise, so that I can ensure that my website functions properly and displays content correctly in different languages.
 
 3. Optimize website for SEO and test for issues
-• As a website owner, I want to research and implement changes to improve my website's search engine ranking, so that I can attract more visitors.
-• As a website owner, I want to perform testing and resolve any issues that arise, so that I can ensure that my website is optimized for search engines and users.
+* As a website owner, I want to research and implement changes to improve my website's search engine ranking, so that I can attract more visitors.
+* As a website owner, I want to perform testing and resolve any issues that arise, so that I can ensure that my website is optimized for search engines and users.
 
 4. Improve web accessibility and test for issues
-• As a website user with a disability, I want to be able to access and use the website without barriers, so that I can benefit from the content and functionality.
-• As a website owner, I want to research and implement changes to improve my website's accessibility, so that I can provide equal access to all users.
-• As a website owner, I want to perform testing and resolve any issues that arise, so that I can ensure that my website meets accessibility standards and guidelines.
+* As a website user with a disability, I want to be able to access and use the website without barriers, so that I can benefit from the content and functionality.
+* As a website owner, I want to research and implement changes to improve my website's accessibility, so that I can provide equal access to all users.
+* As a website owner, I want to perform testing and resolve any issues that arise, so that I can ensure that my website meets accessibility standards and guidelines.
 
 5. Develop responsive content template and homepage
-• As a website owner, I want to create a responsive content template and homepage, so that my website is optimized for viewing on different devices and screen sizes.
-• As a website user, I want to be able to easily navigate and find relevant information on the homepage, so that I can quickly understand the purpose of the website.
+* As a website owner, I want to create a responsive content template and homepage, so that my website is optimized for viewing on different devices and screen sizes.
+* As a website user, I want to be able to easily navigate and find relevant information on the homepage, so that I can quickly understand the purpose of the website.
 
 6. Implement GDPR compliance using Consent API and Javascript
-• As a website owner, I want to implement GDPR requirements using Consent API and Javascript, so that I can comply with data protection regulations and protect user privacy.
+* As a website owner, I want to implement GDPR requirements using Consent API and Javascript, so that I can comply with data protection regulations and protect user privacy.
 
 7. Measure deployment times and research ways to improve them
-• As a website owner, I want to measure deployment times, so that I can identify areas for improvement and optimize the deployment process.
-• As a website owner, I want to research ways to improve deployment times, so that I can deploy changes quickly and efficiently.
+* As a website owner, I want to measure deployment times, so that I can identify areas for improvement and optimize the deployment process.
+* As a website owner, I want to research ways to improve deployment times, so that I can deploy changes quickly and efficiently.
 
 8. Measure automated test times and research ways to improve them
-• As a website owner, I want to measure automated test times, so that I can identify areas for improvement and optimize the testing process.
-• As a website owner, I want to research ways to improve automated test times, so that I can ensure that testing is efficient and effective.
+* As a website owner, I want to measure automated test times, so that I can identify areas for improvement and optimize the testing process.
+* As a website owner, I want to research ways to improve automated test times, so that I can ensure that testing is efficient and effective.
 
 9. Develop automated tests using Playwright and test website performance
-• As a website owner, I want to develop automated tests using Playwright, so that I can measure website performance and identify issues.
-• As a website owner, I want to test website performance using automated tests, so that I can ensure that my website is fast and responsive.
+* As a website owner, I want to develop automated tests using Playwright, so that I can measure website performance and identify issues.
+* As a website owner, I want to test website performance using automated tests, so that I can ensure that my website is fast and responsive.
 
 10. Set up deployment for team members to track progress
-• As a team member, I want to be able to view the progress of the sprint, so that I can stay up to date with project status and contribute to the team's efforts.
-• As a website owner, I want to set up a deployment that all members of my team can see, so that we can track progress and collaborate more effectively.
+* As a team member, I want to be able to view the progress of the sprint, so that I can stay up to date with project status and contribute to the team's efforts.
+* As a website owner, I want to set up a deployment that all members of my team can see, so that we can track progress and collaborate more effectively.
 
