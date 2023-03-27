@@ -35,13 +35,13 @@
 
 ## Break Down Epics into Smaller User Stories:
 1. Implement legal changes and testing
-• As a website owner, I want to research and update legal requirements for my website, so that I can ensure compliance with laws and regulations.
-• As a website owner, I want to perform testing and resolve any issues that arise, so that I can ensure that my website is legally compliant and minimize legal risk.
+* As a website owner, I want to research and update legal requirements for my website, so that I can ensure compliance with laws and regulations.
+*  As a website owner, I want to perform testing and resolve any issues that arise, so that I can ensure that my website is legally compliant and minimize legal risk.
 
 2. Add internationalization features and test for issues
-• As a website user, I want to be able to view the website in my preferred language, so that I can better understand the content.
-• As a website owner, I want to research and implement internationalization features for my website, so that I can reach a wider audience and provide a better user experience.
-• As a website owner, I want to perform testing and resolve any issues that arise, so that I can ensure that my website functions properly and displays content correctly in different languages.
+*  As a website user, I want to be able to view the website in my preferred language, so that I can better understand the content.
+*  As a website owner, I want to research and implement internationalization features for my website, so that I can reach a wider audience and provide a better user experience.
+*  As a website owner, I want to perform testing and resolve any issues that arise, so that I can ensure that my website functions properly and displays content correctly in different languages.
 
 3. Optimize website for SEO and test for issues
 • As a website owner, I want to research and implement changes to improve my website's search engine ranking, so that I can attract more visitors.
