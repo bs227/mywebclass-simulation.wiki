@@ -225,7 +225,7 @@
 6.	The website owner does not receive notifications when new legal requirements or changes to existing requirements are identified, leading to non-compliance with updated laws and regulations.
 7.	The resources or support for understanding and complying with legal requirements are not easily accessible or not helpful.
 
-	As a website user, I want to be able to view the website in my preferred language, so that I can better understand the content.
+* As a website user, I want to be able to view the website in my preferred language, so that I can better understand the content.
 
 1.	User selects a preferred language from the language selector.
 2.	The website content is displayed in the selected language.
@@ -234,6 +234,27 @@
 5.	User selects a preferred language from the language selector.
 6.	If the selected language is not available for a particular page, the default language must be used.
 7.	If the user enters an unsupported language or makes a mistake while selecting the language, an error message should be displayed, informing the user of the error and providing instructions to correct it.
+
+* As a website owner, I want to research and implement changes to improve my website's search engine ranking, so that I can attract more visitors.
+
+1.	The website owner is able to access the SEO tool or service without any technical issues.
+2.	The SEO tool or service provides clear and actionable recommendations for improving the website's search engine ranking.
+3.	The website owner is able to successfully implement changes to improve their website's ranking and see a noticeable increase in website traffic and engagement.
+4.	The SEO tool or service provides regular updates and notifications that help the website owner stay on top of changes to search engine algorithms and trends.
+5.	The website owner enters incorrect or incomplete data into the SEO tool or service, leading to inaccurate recommendations or analysis.
+6.	The SEO tool or service provides recommendations that are difficult or impossible to implement due to technical limitations or other constraints.
+7.	The website owner implements changes recommended by the SEO tool or service, but sees no improvement in their website's search engine ranking or traffic.
+8.	The SEO tool or service experiences technical issues or downtime, preventing the website owner from accessing or using it effectively.
+
+* As a website user with a disability, I want to be able to access and use the website without barriers, so that I can benefit from the content and functionality.
+
+1.	User with a visual impairment can navigate the website using a screen reader and access all of the website's content.
+2.	User with limited mobility can use the website's keyboard-only navigation and access all of the website's features.
+3.	User with a hearing impairment can access video content with closed captioning.
+4.	User attempts to fill out a form, but the form fields are not labeled properly, causing confusion and difficulty.
+5.	User with a cognitive disability becomes overwhelmed by flashing content on the website and experiences a seizure.
+6.	User with a mobility impairment is unable to access certain features of the website due to lack of keyboard navigation.
+
 
 
 
