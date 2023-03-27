@@ -134,6 +134,21 @@
 > Importance: Low
 > Urgency: Low
 
+## Estimate Effort Required:
+* As a website owner, I want to research and update legal requirements for my website, so that I can ensure compliance with laws and regulations.
+Estimation: 1-2 weeks
+Resources: legal expertise, research materials, access to relevant laws and regulations.
+* As a website user, I want to be able to view the website in my preferred language, so that I can better understand the content.
+* Estimation: 1-2 days
+Resources: translation services, localization tools, language settings, testing resources.
+* As a website owner, I want to research and implement changes to improve my website's search engine ranking, so that I can attract more visitors.
+Estimation: 2-3 weeks
+Resources: SEO expertise, keyword research tools, website analytics, content optimization tools.
+•	As a website user with a disability, I want to be able to access and use the website without barriers, so that I can benefit from the content and functionality.
+Estimation: 1-2 weeks 
+Resources: accessibility guidelines, accessibility testing tools, website design expertise, user feedback.
+
+
 
 
 
