@@ -179,7 +179,7 @@
   * Estimation: 1-2 days
   * Resources: deployment tools, collaboration tools, testing resources, team communication tools.
 
-Assign Story Points:
+## Assign Story Points:
 • As a website owner, I want to research and update legal requirements for my website, so that I can ensure compliance with laws and regulations. 
   * Story Points: 5
 
