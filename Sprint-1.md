@@ -179,6 +179,35 @@
   * Estimation: 1-2 days
   * Resources: deployment tools, collaboration tools, testing resources, team communication tools.
 
+Assign Story Points:
+• As a website owner, I want to research and update legal requirements for my website, so that I can ensure compliance with laws and regulations. 
+  * Story Points: 5
+
+• As a website user, I want to be able to view the website in my preferred language, so that I can better understand the content. 
+ * Story Points: 2
+
+• As a website owner, I want to research and implement changes to improve my website's search engine ranking, so that I can attract more visitors.
+ * Story Points: 8
+
+• As a website user with a disability, I want to be able to access and use the website without barriers, so that I can benefit from the content and functionality.
+ * Story Points: 8
+
+• As a website owner, I want to create a responsive content template and homepage, so that my website is optimized for viewing on different devices and screen sizes. 
+ * Story Points: 5
+
+• As a website user, I want to be able to easily navigate and find relevant information on the homepage, so that I can quickly understand the purpose of the website. 
+ * Story Points: 2
+
+• As a website owner, I want to implement GDPR requirements using Consent API and Javascript, so that I can comply with data protection regulations and protect user privacy. 
+ * Story Points: 8
+
+• As a website owner, I want to measure deployment times, so that I can identify areas for improvement and optimize the deployment process.
+ * Story Points: 2
+
+• As a website owner, I want to measure automated test times, so that I can identify areas for improvement and optimize the testing process.
+ * Story Points: 2
+
+
 
 
 
