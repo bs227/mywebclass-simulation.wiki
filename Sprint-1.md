@@ -91,13 +91,50 @@
 ## Prioritize User Stories:
 1. As a website user with a disability, I want to be able to access and use the website without barriers, so that I can benefit from the content and functionality. 
 
-***
- Importance: High
+> Importance: High
 > Urgency: High
+
 2. As a website owner, I want to implement GDPR requirements using Consent API and Javascript, so that I can comply with data protection regulations and protect user privacy. 
-Importance: High
-Urgency: High
+> Importance: High
+> Urgency: High
+
 3. As a website user, I want to be able to view the website in my preferred language, so that I can better understand the content. 
+> Importance: High
+> Urgency: Medium
+
+4. As a website owner, I want to research and update legal requirements for my website, so that I can ensure compliance with laws and regulations.
+> Importance: High
+> Urgency: Low
+
+5. As a website owner, I want to develop automated tests using Playwright, so that I can measure website performance and identify issues.
+> Importance: Medium
+> Urgency: High
+
+6. As a website owner, I want to measure automated test times, so that I can identify areas for improvement and optimize the testing process. 
+> Importance: Medium
+> Urgency: Medium
+
+7. As a website owner, I want to create a responsive content template and homepage, so that my website is optimized for viewing on different devices and screen sizes. 
+> Importance: Medium
+> Urgency: Medium
+
+8. As a website owner, I want to research and implement changes to improve my website's search engine ranking, so that I can attract more visitors. 
+> Importance: Medium
+> Urgency: Low
+
+9. As a website owner, I want to measure deployment times, so that I can identify areas for improvement and optimize the deployment process. 
+> Importance: Low
+> Urgency: High
+
+10. As a website user, I want to be able to easily navigate and find relevant information on the homepage, so that I can quickly understand the purpose of the website. 
+> Importance: Low
+> Urgency: Medium
+
+11. As a project manager, I want to set up a deployment that all members of my team can see, so that we can track progress and collaborate more effectively. 
+> Importance: Low
+> Urgency: Low
+
+
 
 
 
